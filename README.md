@@ -47,7 +47,7 @@ This project turns raw admission records into an interactive Power BI dashboard 
 
 ## 🧮 SQL Highlights
 
-The script in [healthcare_analytics_queries.sql](sql/healthcare_analytics_queries.sql) covers:
+The script in [healthcare_analytics_queries.sql](healthcare_analytics_queries.sql) covers:
 - Table row counts and sample previews
 - Missing-value and duplicate `Encounter_ID` checks
 - Patient gender distribution
