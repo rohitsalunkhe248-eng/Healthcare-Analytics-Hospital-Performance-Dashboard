@@ -105,7 +105,7 @@ The script in [healthcare_analytics_queries.sql](healthcare_analytics_queries.sq
 
 ## 👤 Author
 
-**Rohit Salunkhe**
+**Rohit Salunkhe**/
 Aspiring Data Analyst | SQL | Power BI | Advanced Excel | Python | Data Visualization | Business Intelligence
 
 [LinkedIn](https://www.linkedin.com/in/rohit-salunkhe-40424b369/) · [GitHub](https://github.com/rohitsalunkhe248-eng)
