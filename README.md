@@ -47,7 +47,7 @@ This project turns raw admission records into an interactive Power BI dashboard 
 
 ## 🧮 SQL Highlights
 
-The script in [sql/Healthcare Analytics & Hospital Performance Dashboard.sql](sql/Healthcare%20Analytics%20%26%20Hospital%20Performance%20Dashboard.sql) covers:
+The script in [sql/Healthcare Analytics & Hospital Performance Dashboard.sql] covers:
 
 - Table row counts and sample previews
 - Missing-value and duplicate `Encounter_ID` checks
