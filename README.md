@@ -80,7 +80,7 @@ The script in [`sql/healthcare_analytics_queries.sql`](sql/healthcare_analytics_
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/<your-username>/healthcare-analytics-hospital-performance-dashboard.git
+   git clone https://github.com/rohitsalunkhe248-eng/Healthcare-Analytics-Hospital-Performance-Dashboard.git
    ```
 2. **Open the dashboard:** open `powerbi/Healthcare_Analytics.pbix` in [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free).
 3. **Refresh data source paths** if Power BI asks: *Home → Transform data → Data source settings*, then point to the CSV files in `data/raw_or_csv/`.
@@ -106,7 +106,9 @@ The script in [`sql/healthcare_analytics_queries.sql`](sql/healthcare_analytics_
 
 ## 👤 Author
 
-**Your Name**
-[LinkedIn]((https://www.linkedin.com/in/rohit-salunkhe-40424b369)) · [GitHub((https://github.com/rohitsalunkhe248-eng/))
+**Rohit Salunkhe**
+Aspiring Data Analyst | SQL | Power BI | Advanced Excel | Python | Data Visualization | Business Intelligence
+
+[LinkedIn](www.linkedin.com/in/rohit-salunkhe-40424b369) · [GitHub](https://github.com/rohitsalunkhe248-eng)
 
 ⭐ If you found this project useful, please give it a star!
