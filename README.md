@@ -81,7 +81,7 @@ The script in [healthcare_analytics_queries.sql](healthcare_analytics_queries.sq
    ```bash
    git clone https://github.com/rohitsalunkhe248-eng/Healthcare-Analytics-Hospital-Performance-Dashboard.git
    ```
-2. **Open the dashboard:** download `Healthcare_Analytics.pbix` from this repository and open it in [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free).
+2. **Open the dashboard:** download `Healthcare_Analytics.pbix` from this repository and open it in [Power BI Desktop](https://www.microsoft.com/en-us/microsoft-fabric/features/power-bi/desktop)) (free).
 3. **Refresh data source paths** if Power BI asks: *Home → Transform data → Data source settings*, then point to the CSV files in `data/raw_or_csv/`.
 4. **Run the SQL (optional):** import the CSVs into MySQL, then run `sql/healthcare_analytics_queries.sql`.
 
