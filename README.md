@@ -2,12 +2,6 @@
 
 An end-to-end data analytics project that analyzes hospital admissions, revenue, patient outcomes and doctor performance using **MySQL**, **Excel** and **Power BI**.
 
-<!-- After adding your screenshot to the images/ folder, remove this comment line and the closing line below:
-![Dashboard Overview](images/dashboard_overview.png)
--->
-
----
-
 ## 📌 Project Overview
 
 Hospital management needs clear answers to questions like: *How many patients are we admitting? Where is revenue lost? Which specialties and diagnoses drive readmissions? How satisfied are patients?*
@@ -113,6 +107,6 @@ The script in [`sql/healthcare_analytics_queries.sql`](sql/healthcare_analytics_
 ## 👤 Author
 
 **Your Name**
-[LinkedIn](https://www.linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
+[LinkedIn](www.linkedin.com/in/rohit-salunkhe-40424b369) · [GitHub]([https://github.com/your-usernam](https://github.com/rohitsalunkhe248-eng/))
 
 ⭐ If you found this project useful, please give it a star!
